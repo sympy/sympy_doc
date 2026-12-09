@@ -1,5 +1,5 @@
 const DOCUMENTATION_OPTIONS = {
-    VERSION: '1.15.0rc3.post334.dev0+g483669ce62.uninstalled',
+    VERSION: '1.15.0rc3.post336.dev0+g4e66d9b8f9.uninstalled',
     LANGUAGE: 'en',
     COLLAPSE_INDEX: false,
     BUILDER: 'html',
